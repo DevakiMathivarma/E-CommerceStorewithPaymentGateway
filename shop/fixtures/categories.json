@@ -1,0 +1,38 @@
+[
+  {
+    "model": "shop.category",
+    "pk": 1,
+    "fields": {
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "categories/electronics.jpg"
+    }
+  },
+  {
+    "model": "shop.category",
+    "pk": 2,
+    "fields": {
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "categories/fashion.jpg"
+    }
+  },
+  {
+    "model": "shop.category",
+    "pk": 3,
+    "fields": {
+      "name": "Grocery",
+      "slug": "grocery",
+      "image": "categories/grocery.jpg"
+    }
+  },
+  {
+    "model": "shop.category",
+    "pk": 4,
+    "fields": {
+      "name": "Books & Stationery",
+      "slug": "books-stationery",
+      "image": "categories/books.jpg"
+    }
+  }
+]

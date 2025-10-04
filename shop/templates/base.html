@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}My Store{% endblock %}</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <script src="/static/js/main.js" defer></script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">My Store</div>
+    <nav>
+      <a href="/" class="link">Home</a>
+      <a href="/cart/" class="link">Cart</a>
+      <a href="/admin/" class="link">Admin</a>
+    </nav>
+  </header>
+  <main class="container fade-in-up">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="footer">© {% now "Y" %} My Store • Built with ❤️</footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-glow"></div>
+  <h1 class="hero-title">Fresh, Simple, Delightful</h1>
+  <p class="hero-sub">Discover products you’ll love. Smooth checkout. Auto GST invoice.</p>
+</section>
+
+<section class="grid">
+  {% for c in cats %}
+    <a href="{% url 'product_list' c.slug %}" class="card hover-float category-card">
+      <div class="cat-img">
+        {% if c.image %}
+          <img src="{{ c.image.url }}" alt="{{ c.name }}">
+        {% else %}
+          <!-- fallback: random placeholder based on slug -->
+          <img src="https://picsum.photos/seed/{{ c.slug }}/400/300" alt="{{ c.name }}">
+        {% endif %}
+      </div>
+      <div class="cat-info">
+        <h3>{{ c.name }}</h3>
+        <p>{{ c.products.count }} products</p>
+      </div>
+    </a>
+  {% empty %}
+    <p>No categories yet. Add via admin.</p>
+  {% endfor %}
+</section>
+
+{% endblock %}

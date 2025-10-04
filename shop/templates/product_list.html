@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}{{ cat.name }}{% endblock %}
+{% block content %}
+<h2 class="section-title">{{ cat.name }}</h2>
+<div class="products">
+  {% for p in products %}
+    <div class="product hover-float">
+    {% if p.image %}
+  <img src="{{ p.image.url }}" alt="{{ p.name }}" />
+{% else %}
+  <!-- Fallback: unique placeholder seeded by slug (always works online) -->
+  <img src="https://picsum.photos/seed/{{ p.slug }}/400/300" alt="{{ p.name }}" />
+{% endif %}
+      <h4>{{ p.name }}</h4>
+      <p class="desc">{{ p.desc|default:'Wonderful product' }}</p>
+      <div class="price-row">
+        <span class="price">₹ {{ p.price }}</span>
+        <a class="btn" href="{% url 'cart_add' p.id %}">Add to Cart</a>
+      </div>
+    </div>
+  {% empty %}
+    <p>No products in this category.</p>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block title %}Checkout{% endblock %}
+{% block head %}
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+{% endblock %}
+{% block content %}
+<h2 class="section-title">Checkout</h2>
+
+{% if form %}
+<form method="post" class="form card">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button class="btn btn-primary">Create Order</button>
+</form>
+{% else %}
+  <div class="card">
+    <p>Order #{{ order.id }} • Amount: <strong>₹ {{ order.total }}</strong></p>
+    <button id="rzp-button" class="btn btn-primary pulse">Pay Now</button>
+  </div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if order %}
+<script>
+  const options = {
+    key: "{{ rzp_key }}",
+    amount: "{{ amount_paise }}",
+    currency: "INR",
+    name: "My Store",
+    description: "Order #{{ order.id }}",
+    order_id: "{{ order.razorpay_order_id }}",
+    handler: function (response){
+      const form = document.createElement('form');
+      form.method = 'POST';
+      form.action = "{% url 'payment_verify' %}";
+      for (const [k,v] of Object.entries(response)){
+        const inp = document.createElement('input');
+        inp.type = 'hidden'; inp.name = k; inp.value = v; form.appendChild(inp);
+      }
+      document.body.appendChild(form);
+      form.submit();
+    },
+    theme: { color: "#4f46e5" },
+    prefill: { name: "{{ order.name }}", email: "{{ order.email }}", contact: "{{ order.phone }}" },
+  };
+  const rzp = new Razorpay(options);
+  document.getElementById('rzp-button').onclick = () => rzp.open();
+</script>
+{% endif %}
+{% endblock %}

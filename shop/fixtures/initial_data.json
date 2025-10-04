@@ -1,0 +1,110 @@
+[
+  { "model": "shop.category", "pk": 1, "fields": { "name": "Electronics", "slug": "electronics" } },
+  { "model": "shop.category", "pk": 2, "fields": { "name": "Fashion", "slug": "fashion" } },
+  { "model": "shop.category", "pk": 3, "fields": { "name": "Grocery", "slug": "grocery" } },
+  { "model": "shop.category", "pk": 4, "fields": { "name": "Books & Stationery", "slug": "books-stationery" } },
+
+  { "model": "shop.product", "pk": 1, "fields": {
+    "category": 1, "name": "Pixel Buds Pro", "slug": "pixel-buds-pro",
+    "price": "14999.00", "image": null,
+    "desc": "Premium ANC earbuds with clear calls and deep bass.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 2, "fields": {
+    "category": 1, "name": "Lenovo IdeaPad Slim 5", "slug": "lenovo-ideapad-slim-5",
+    "price": "58990.00", "image": null,
+    "desc": "14\" thin-and-light laptop for everyday productivity.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 3, "fields": {
+    "category": 1, "name": "Logitech MX Master 3S", "slug": "logitech-mx-master-3s",
+    "price": "8999.00", "image": null,
+    "desc": "Ergonomic wireless mouse with MagSpeed scroll.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 4, "fields": {
+    "category": 1, "name": "Samsung 24\" IPS Monitor", "slug": "samsung-24-ips-monitor",
+    "price": "12999.00", "image": null,
+    "desc": "Full HD, 75Hz, slim bezels for work and play.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 5, "fields": {
+    "category": 1, "name": "Anker PowerCore 20K", "slug": "anker-powercore-20k",
+    "price": "3499.00", "image": null,
+    "desc": "High-capacity power bank with fast charging.", "is_active": true
+  }},
+
+  { "model": "shop.product", "pk": 6, "fields": {
+    "category": 2, "name": "Men's Cotton Casual Shirt", "slug": "mens-cotton-casual-shirt",
+    "price": "1199.00", "image": null,
+    "desc": "Soft, breathable fabric with a modern fit.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 7, "fields": {
+    "category": 2, "name": "Women's A-Line Dress", "slug": "womens-a-line-dress",
+    "price": "1699.00", "image": null,
+    "desc": "Elegant silhouette with flowy comfort.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 8, "fields": {
+    "category": 2, "name": "Unisex Running Shoes", "slug": "unisex-running-shoes",
+    "price": "2199.00", "image": null,
+    "desc": "Lightweight cushioning for daily runs.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 9, "fields": {
+    "category": 2, "name": "Classic Leather Belt", "slug": "classic-leather-belt",
+    "price": "799.00", "image": null,
+    "desc": "Genuine leather with brushed metal buckle.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 10, "fields": {
+    "category": 2, "name": "Round Sunglasses", "slug": "round-sunglasses",
+    "price": "999.00", "image": null,
+    "desc": "UV400 protection with retro style.", "is_active": true
+  }},
+
+  { "model": "shop.product", "pk": 11, "fields": {
+    "category": 3, "name": "Organic Bananas (1kg)", "slug": "organic-bananas-1kg",
+    "price": "79.00", "image": null,
+    "desc": "Naturally ripened, ready to eat.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 12, "fields": {
+    "category": 3, "name": "Farm Fresh Tomatoes (1kg)", "slug": "farm-fresh-tomatoes-1kg",
+    "price": "59.00", "image": null,
+    "desc": "Juicy, flavorful tomatoes for salads and curries.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 13, "fields": {
+    "category": 3, "name": "Whole Wheat Atta (5kg)", "slug": "whole-wheat-atta-5kg",
+    "price": "289.00", "image": null,
+    "desc": "Stone-ground flour for soft rotis.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 14, "fields": {
+    "category": 3, "name": "Cow Ghee (1L)", "slug": "cow-ghee-1l",
+    "price": "599.00", "image": null,
+    "desc": "Aromatic and pure clarified butter.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 15, "fields": {
+    "category": 3, "name": "Basmati Rice (5kg)", "slug": "basmati-rice-5kg",
+    "price": "649.00", "image": null,
+    "desc": "Long-grain rice with rich aroma.", "is_active": true
+  }},
+
+  { "model": "shop.product", "pk": 16, "fields": {
+    "category": 4, "name": "Hardcover Notebook (A5)", "slug": "hardcover-notebook-a5",
+    "price": "249.00", "image": null,
+    "desc": "200 pages, dotted, premium paper.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 17, "fields": {
+    "category": 4, "name": "Gel Pen Set (Pack of 10)", "slug": "gel-pen-set-pack-of-10",
+    "price": "199.00", "image": null,
+    "desc": "Smooth ink flow, assorted colors.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 18, "fields": {
+    "category": 4, "name": "Sticky Notes (5 Colors)", "slug": "sticky-notes-5-colors",
+    "price": "129.00", "image": null,
+    "desc": "Vibrant notes for reminders and bookmarks.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 19, "fields": {
+    "category": 4, "name": "Desk Organizer", "slug": "desk-organizer",
+    "price": "499.00", "image": null,
+    "desc": "Keep pens, notes, and clips tidy.", "is_active": true
+  }},
+  { "model": "shop.product", "pk": 20, "fields": {
+    "category": 4, "name": "Classic Novel: The Alchemist", "slug": "classic-novel-the-alchemist",
+    "price": "299.00", "image": null,
+    "desc": "Bestselling inspirational fiction.", "is_active": true
+  }}
+]

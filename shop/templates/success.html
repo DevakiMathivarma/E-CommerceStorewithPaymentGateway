@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Success{% endblock %}
+{% block content %}
+<div class="card success-card pop-in">
+  <h2>Payment Successful 🎉</h2>
+  <p>Order #{{ order.id }} confirmed.</p>
+  {% if order.paid %}
+    <a class="btn" href="{% url 'invoice_pdf' order.id %}">Download GST Invoice (PDF)</a>
+  {% endif %}
+  <a class="link" href="/">Continue Shopping</a>
+</div>
+{% endblock %}
